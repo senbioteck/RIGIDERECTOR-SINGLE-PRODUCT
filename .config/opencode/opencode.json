@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "minimax": {
+      "npm": "@ai-sdk/anthropic",
+      "options": {
+        "baseURL": "https://api.minimax.io/anthropic/v1",
+        "apiKey": "sk-cp-qIKppfLCosKjR1BVZucmwzTuvq-ZEwMsxUeq2heGtpstHTXkPtJAjWWmkhjLDQrGUMCKYnRCAO6Fa3_Ly5_AbG0o5Z7OxTnsbsop_RU6_iXRjDT8FC8Uq58"
+      },
+      "models": {
+        "MiniMax-M2.7": {
+          "name": "MiniMax-M2.7"
+        }
+      }
+    }
+  }
+}

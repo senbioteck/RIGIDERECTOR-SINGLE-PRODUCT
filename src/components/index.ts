@@ -1,0 +1,10 @@
+export { Hero } from "./Hero";
+export { Benefits } from "./Benefits";
+export { HowItWorks } from "./HowItWorks";
+export { Ingredients } from "./Ingredients";
+export { Testimonials } from "./Testimonials";
+export { TrustBadges } from "./TrustBadges";
+export { Pricing } from "./Pricing";
+export { FAQ } from "./FAQ";
+export { Footer } from "./Footer";
+export { StickyMobileCTA } from "./StickyMobileCTA";
